@@ -326,10 +326,10 @@
     <h2 id="foottitle">Une circulaire complète à consulter ?</h2>
     <div class="flyerlinks" id="flyerlinks"></div>
     <p class="note" id="legalnote">Zeluvia est indépendant et n'est affilié à aucune des épiceries nommées. Les noms des enseignes appartiennent à leurs propriétaires respectifs.</p>
-    <p class="note" id="footenote">Prix valides du 3 au 9 décembre 2026. Prix relevés dans les circulaires de la semaine des 6 épiceries. Les prix en magasin peuvent varier.</p>
+    <p class="note" id="footenote">Prix valides du 10 au 16 décembre 2026. Prix relevés dans les circulaires de la semaine des 6 épiceries. Les prix en magasin peuvent varier.</p>
     <details>
       <summary id="srcsummary">Sources des prix et des photos</summary>
-      <p id="srcp">Prix : circulaires hebdomadaires officielles de IGA, Maxi, Metro, Provigo, Super C et Walmart (semaine du 3 au 9 décembre 2026). Photos : photos des produits lorsqu'elles sont disponibles ; sinon, la mention « Photo non disponible » s'affiche.</p>
+      <p id="srcp">Prix : circulaires hebdomadaires officielles de IGA, Maxi, Metro, Provigo, Super C et Walmart (semaine du 10 au 16 décembre 2026). Photos : photos des produits lorsqu'elles sont disponibles ; sinon, la mention « Photo non disponible » s'affiche.</p>
     </details>
     <button class="kofi" id="kofi">☕ Offrir un café : 3 $</button>
   </footer>
@@ -381,52 +381,52 @@ const STORES = [
 const STORE_ALPHA = STORES.map((s, i) => i).sort((a, b) => STORES[a].name.localeCompare(STORES[b].name, "fr"));
 
 const DATA = [
-[0,"Framboises",1.98,"170 g","fixe"],[0,"Poitrines de poulet désossées sans peau",4.98,"/lb","lb"],[0,"Côtelettes de porc",2.98,"/lb","lb"],[0,"Jambonneau Cook's",2.48,"/lb","lb"],[0,"Pommes Cortland, Empire ou McIntosh",3.48,"sac 4 lb","fixe"],[0,"Patates douces",0.88,"/lb","lb"],[0,"Couronnes de brocoli",1.48,"ch.","fixe"],[0,"Tomates sur vigne",1.88,"/lb","lb"],[0,"Fromage PC râpé ou en barre, ou Mozzarellissima Saputo",5.88,"250-500 g","fixe"],[0,"Soupe Campbell's prête à servir ou Habitant",1.48,"510/796 ml","fixe"],[0,"Pâtes Primo",1.48,"700/750 g","fixe"],[0,"Huile végétale Unico",8.88,"3 L","fixe"],
-[1,"Bleuets",1.97,"170 g","fixe"],[1,"Jeune dindon surgelé Flamingo",1.75,"/lb","lb"],[1,"Cuisses de poulet fraîches",1.95,"/lb","lb"],[1,"Bœuf haché mi-maigre",4.77,"/lb","lb"],[1,"Fromage Black Diamond ou P'tit Québec",4.97,"300-400 g","fixe"],[1,"Poires Anjou, Bosc, rouges, Rocha ou asiatiques",1.44,"/lb","lb"],[1,"Oranges Navel",2.88,"sac 3 lb","fixe"],[1,"Concombre anglais sans pépins",1.25,"ch.","fixe"],[1,"Cœurs de laitue romaine Andy Boy",2.95,"paquet 3","fixe"],[1,"Bacon tranché Lafleur",4.99,"500 g","fixe"],[1,"Saumon de l'Atlantique fumé Irrésistible",6.99,"130 g","fixe"],[1,"Crème Selection 10 % ou 35 %",2.99,"473 ml/1 L","fixe"],
-[2,"Jeune dinde surgelée Butterball ou Irrésistible",2.49,"/lb","lb"],[2,"Rôti de bas de palette désossé",6.99,"/lb","lb"],[2,"Filet de saumon coho",8.99,"/lb","lb"],[2,"Viande à fondue Selection",5.95,"175-350 g","fixe"],[2,"Sauce pour pâtes Classico",2.97,"600 ml","fixe"],[2,"Framboises (membre)",1.99,"170 g","fixe"],[2,"Mûres (membre)",1.99,"170 g","fixe"],[2,"Petites pommes de terre blanches",0.99,"sac 3 lb","fixe"],[2,"Beurre Selection salé (membre)",4.44,"454 g","fixe"],[2,"Brocoli",2.44,"ch.","fixe"],[2,"Champignons blancs entiers biologiques Mieux-Être",1.99,"227 g","fixe"],[2,"Fromage à la crème Philadelphia",3.97,"ch.","fixe"],
-[3,"Porc haché maigre frais (membre)",1.97,"/lb","lb"],[3,"Rôti d'épaule de porc frais (membre)",1.97,"/lb","lb"],[3,"Veau haché maigre (membre)",4.87,"/lb","lb"],[3,"Jeune dindon assaisonné Exceldor",2.29,"/lb","lb"],[3,"Côtelettes de longe de porc frais",2.49,"/lb","lb"],[3,"Filet de porc frais",3.99,"/lb","lb"],[3,"Clémentines (membre)",3.99,"caisse 4 lb","fixe"],[3,"Framboises (membre)",3.99,"340 g","fixe"],[3,"Pommes Cortland",6,"sac 8 lb","fixe"],[3,"Carottes",4,"sac 10 lb","fixe"],[3,"Oignons jaunes",4,"sac 10 lb","fixe"],[3,"Fromage P'tit Québec",4.97,"400 g","fixe"],
-[4,"Poitrines de poulet désossées, sans peau",4.99,"/lb","lb"],[4,"Côtelettes de porc avec os",2.98,"/lb","lb"],[4,"Framboises",2,"170 g","fixe"],[4,"Clémentines",5,"boîte 5 lb","fixe"],[4,"Carottes Farmer's Market",1.50,"sac 3 lb","fixe"],[4,"Oignons jaunes Farmer's Market",1.50,"sac 3 lb","fixe"],[4,"Soupe condensée Aylmer",0.67,"ch.","fixe"],[4,"Avocat",1,"ch.","fixe"],[4,"Mûres",3,"ch.","fixe"],[4,"Farine tout usage Robin Hood ou Five Roses",12,"sac 10 kg","fixe"],[4,"Saucisses de porc préparées en magasin",6,"/lb","lb"],[4,"Crème glacée ou barres Häagen-Dazs",4.94,"ch.","fixe"],
-[5,"Jambon fumé à l'érable Great Value, avec os",1.97,"/lb","lb"],[5,"Rôti de porc picnic",2.97,"/lb","lb"],[5,"Poitrines de poulet Maple Leaf Prime",6.34,"/lb","lb"],[5,"Rôti de poitrine de dindon Butterball surgelé",17.97,"1,2 kg","fixe"],[5,"Ananas Golden",3.84,"ch.","fixe"],[5,"Patates douces en vrac",1.44,"/lb","lb"],[5,"Carottes ou oignons jaunes Your Fresh Market",2.44,"sac 3 lb","fixe"],[5,"Concombres sans pépins",1.44,"ch.","fixe"],[5,"Beurre Great Value",4.97,"454 g","fixe"],[5,"Bouillon Campbell's",1.74,"900 ml","fixe"],[5,"Bleuets",3.84,"1 chopine","fixe"],[5,"Chou vert ou rouge",0.98,"/lb","lb"]
+[0,"Mûres",1.99,"170 g","fixe"],[0,"Pommes de terre Russet Délices du Marché",1.99,"sac 10 lb","fixe"],[0,"Gros œufs blancs Sans Nom",2.99,"12 unités","fixe"],[0,"Bœuf haché maigre, format club",4.97,"/lb","lb"],[0,"Pilons de poulet frais, format club",2.44,"/lb","lb"],[0,"Fromage P'tit Québec",4.97,"400 g","fixe"],[0,"Oranges",3.49,"sac 3 lb","fixe"],[0,"Avocats Délices du Marché",3.99,"sac 5","fixe"],[0,"Mini-concombres Délices du Marché",1.99,"paquet 6","fixe"],[0,"Oignons rouges",2.49,"sac 3 lb","fixe"],[0,"Choux de Bruxelles",2.49,"454 g","fixe"],[0,"Farine tout usage Sans Nom (membre)",2.50,"2,5 kg","fixe"],
+[1,"Mûres",1.67,"170 g","fixe"],[1,"Framboises",1.97,"170 g","fixe"],[1,"Canneberges du Québec",1.97,"340 g","fixe"],[1,"Pommes Empire, Spartan, Russet ou Rosinette",2.88,"sac 3 lb","fixe"],[1,"Chou vert ou rutabaga du Québec",0.59,"/lb","lb"],[1,"Carottes du Québec",0.99,"sac 3 lb","fixe"],[1,"Oignons jaunes du Québec",0.99,"sac 3 lb","fixe"],[1,"Champignons blancs",1.47,"227 g","fixe"],[1,"Gros œufs blancs Selection",2.95,"12 unités","fixe"],[1,"Dindon surgelé Flamingo",2.88,"/lb","lb"],[1,"Poitrines de poulet désossées sans peau",4.86,"/lb","lb"],[1,"Filets de saumon de l'Atlantique ou Coho frais",9.85,"/lb","lb"],
+[2,"Gros raisins verts ou noirs",2.88,"/lb","lb"],[2,"Couronne de brocoli",1.44,"ch.","fixe"],[2,"Courgettes",1.44,"/lb","lb"],[2,"Patates douces",1.44,"/lb","lb"],[2,"Bleuets",3.99,"ch.","fixe"],[2,"Laitue en duo Gen V",2.99,"duo","fixe"],[2,"Fruits surgelés Irrésistible",3.99,"400-600 g","fixe"],[2,"Jeune dindon surgelé Butterball, Irrésistible ou Flamingo",2.49,"/lb","lb"],[2,"Porc haché extra-maigre",2.99,"/lb","lb"],[2,"Fromage Selection ou Irrésistible (membre)",4.44,"ch.","fixe"],[2,"Pizza surgelée Mikes",5.99,"552-871 g","fixe"],[2,"Craquelins Breton Dare",1.99,"ch.","fixe"],
+[3,"Mûres (membre)",1.92,"170 g","fixe"],[3,"Canneberges fraîches du Québec (membre)",1.92,"340 g","fixe"],[3,"Patates douces à chair orange",0.97,"/lb","lb"],[3,"Poitrines de poulet frais Exceldor désossées sans peau",5.99,"/lb","lb"],[3,"Épaule de porc fumée Montréal picnic",2.99,"/lb","lb"],[3,"Filet de porc frais Olymel",4.99,"/lb","lb"],[3,"Avocats Hass en filet de cinq (membre)",2.97,"sac 5","fixe"],[3,"Bifteck ou rôti de haut de surlonge Sterling Silver",9.88,"/lb","lb"],[3,"Fromage Compliments (membre)",4.44,"400 g","fixe"],[3,"Saumon Atlantique fumé surgelé",10.99,"300 g","fixe"],[3,"Pâtes alimentaires Catelli",1.25,"ch.","fixe"],[3,"Croustilles Lay's",2.77,"177-235 g","fixe"],
+[4,"Avocats Délices du Marché",3,"sac 5","fixe"],[4,"Pommes McIntosh ou Cortland du Québec",3.50,"sac 4 lb","fixe"],[4,"Bleuets",4.77,"340 g","fixe"],[4,"Rôti ou bifteck d'intérieur de ronde de bœuf",6.99,"/lb","lb"],[4,"Filets de saumon Coho, format Club",9.85,"/lb","lb"],[4,"Dindon PC ou Butterball",2.99,"/lb","lb"],[4,"Portion de jambon Cook's",2.44,"/lb","lb"],[4,"Fromage Boursin à tartiner",4.50,"150 g","fixe"],[4,"Crevettes blanches du Pacifique PC décortiquées",8,"400 g","fixe"],[4,"Sucre granulé Lantic",2,"2 kg","fixe"],[4,"Pâtes Barilla spaghettini",1.66,"410 g","fixe"],[4,"Pizza Dr. Oetker Ristorante",3.50,"340 g","fixe"],
+[5,"Bleuets",4.44,"1 chopine","fixe"],[5,"Patates douces en vrac",1.44,"/lb","lb"],[5,"Portion de jambon fumé au noyer avec os Great Value",1.97,"/lb","lb"],[5,"Filets de porc Olymel sous vide, paquet de 2",3.98,"/lb","lb"],[5,"Bacon Great Value",3.97,"375 g","fixe"],[5,"Beurre Great Value",4.97,"454 g","fixe"],[5,"Fromage Boursin ou brie double crème Mon marché fraîcheur",4.98,"150-200 g","fixe"],[5,"Fromage P'tit Québec râpé",5.48,"320 g","fixe"],[5,"Lait évaporé Carnation",1.74,"354 ml","fixe"],[5,"Margarine Becel",5.98,"637-850 g","fixe"],[5,"Huile d'olive extra-vierge Saporito",8.44,"1 L","fixe"],[5,"Cuisses de poulet frais avec dos Olymel",2.71,"/lb","lb"]
 ];
 
 const CAT = [
-"fl","v","v","v","fl","fl","fl","fl","pl","gm","gm","gm",
-"fl","v","v","v","pl","fl","fl","fl","fl","v","v","pl",
-"v","v","v","v","gm","fl","fl","fl","pl","fl","fl","pl",
-"v","v","v","v","v","v","fl","fl","fl","fl","fl","pl",
-"v","v","fl","fl","fl","fl","gm","fl","fl","gm","v","gm",
-"v","v","v","v","fl","fl","fl","fl","pl","gm","fl","fl"
+"fl","fl","pl","v","v","pl","fl","fl","fl","fl","fl","gm",
+"fl","fl","fl","fl","fl","fl","fl","fl","pl","v","v","v",
+"fl","fl","fl","fl","fl","fl","fl","v","v","pl","gm","gm",
+"fl","fl","fl","v","v","v","fl","v","pl","v","gm","gm",
+"fl","fl","fl","v","v","v","v","pl","v","gm","gm","gm",
+"fl","fl","v","v","v","pl","pl","pl","gm","pl","gm","v"
 ];
 
 const GKEY = [
-"framboises","poitrinespoulet","cotelettesporc","","","patatesdouces","brocoli","","","","","",
-"","dindon","","","","","","","","","","",
-"dindon","","","","","framboises","","","beurre","brocoli","","",
-"","","","dindon","","","","","","","","",
-"poitrinespoulet","cotelettesporc","framboises","","","","","","","","","",
-"","","poitrinespoulet","","","patatesdouces","","","beurre","","",""
+"mures","","oeufs","","","ptitquebec","","avocats","","","","",
+"mures","","canneberges","","","","","","oeufs","dindon","","",
+"","","","patatesdouces","","","","dindon","","","","",
+"mures","canneberges","patatesdouces","","","","avocats","","","","","",
+"avocats","","","","","dindon","","","","","","",
+"","patatesdouces","","","","","","ptitquebec","","","",""
 ];
 
 const PHOTO = DATA.map((_, i) => (window.ZPHOTOS || {})[i] || "");
 
-const NAME_EN = ["Raspberries", "Boneless skinless chicken breasts", "Pork chops", "Cook's ham hock", "Cortland, Empire or McIntosh apples", "Sweet potatoes", "Broccoli crowns", "Vine tomatoes", "PC shredded or block cheese, or Saputo Mozzarellissima", "Campbell's ready-to-serve or Habitant soup", "Primo pasta", "Unico vegetable oil", "Blueberries", "Flamingo frozen young turkey", "Fresh chicken thighs", "Medium ground beef", "Black Diamond or P'tit Québec cheese", "Anjou, Bosc, red, Rocha or Asian pears", "Navel oranges", "Seedless English cucumber", "Andy Boy romaine hearts", "Lafleur sliced bacon", "Irrésistible smoked Atlantic salmon", "Selection cream 10% or 35%", "Butterball or Irrésistible frozen young turkey", "Boneless bottom blade roast", "Coho salmon fillet", "Selection fondue meat", "Classico pasta sauce", "Raspberries (member)", "Blackberries (member)", "Small white potatoes", "Selection salted butter (member)", "Broccoli", "Organic whole white mushrooms", "Philadelphia cream cheese", "Fresh lean ground pork (member)", "Fresh pork shoulder roast (member)", "Lean ground veal (member)", "Exceldor seasoned young turkey", "Fresh pork loin chops", "Fresh pork tenderloin", "Clementines (member)", "Raspberries (member)", "Cortland apples", "Carrots", "Yellow onions", "P'tit Québec cheese", "Boneless skinless chicken breasts", "Bone-in pork chops", "Raspberries", "Clementines", "Farmer's Market carrots", "Farmer's Market yellow onions", "Aylmer condensed soup", "Avocado", "Blackberries", "Robin Hood or Five Roses all-purpose flour", "In-store made pork sausages", "Häagen-Dazs ice cream or bars", "Great Value maple smoked ham, bone-in", "Picnic pork roast", "Maple Leaf Prime chicken breasts", "Butterball frozen turkey breast roast", "Golden pineapple", "Bulk sweet potatoes", "Your Fresh Market carrots or yellow onions", "Seedless cucumbers", "Great Value butter", "Campbell's broth", "Blueberries", "Green or red cabbage"];
+const NAME_EN = ["Blackberries", "Délices du Marché Russet potatoes", "No Name large white eggs", "Lean ground beef, club pack", "Fresh chicken drumsticks, club pack", "P'tit Québec cheese", "Oranges", "Délices du Marché avocados", "Délices du Marché mini cucumbers", "Red onions", "Brussels sprouts", "No Name all-purpose flour (member)", "Blackberries", "Raspberries", "Quebec cranberries", "Empire, Spartan, Russet or Rosinette apples", "Quebec green cabbage or rutabaga", "Quebec carrots", "Quebec yellow onions", "White mushrooms", "Selection large white eggs", "Flamingo frozen turkey", "Boneless skinless chicken breasts", "Fresh Atlantic or Coho salmon fillets", "Large green or black grapes", "Broccoli crown", "Zucchini", "Sweet potatoes", "Blueberries", "Gen V lettuce duo", "Irrésistible frozen fruit", "Butterball, Irrésistible or Flamingo frozen young turkey", "Extra-lean ground pork", "Selection or Irrésistible cheese (member)", "Mikes frozen pizza", "Dare Breton crackers", "Blackberries (member)", "Fresh Quebec cranberries (member)", "Orange-flesh sweet potatoes", "Exceldor fresh boneless skinless chicken breasts", "Montreal smoked pork shoulder picnic", "Olymel fresh pork tenderloin", "Hass avocados, bag of five (member)", "Sterling Silver top sirloin steak or roast", "Compliments cheese (member)", "Frozen smoked Atlantic salmon", "Catelli pasta", "Lay's chips", "Délices du Marché avocados", "Quebec McIntosh or Cortland apples", "Blueberries", "Beef inside round roast or steak", "Coho salmon fillets, Club pack", "PC or Butterball turkey", "Cook's ham portion", "Boursin spreadable cheese", "PC peeled Pacific white shrimp", "Lantic granulated sugar", "Barilla spaghettini pasta", "Dr. Oetker Ristorante pizza", "Blueberries", "Bulk sweet potatoes", "Great Value hickory smoked bone-in ham portion", "Olymel vacuum-packed pork tenderloins, pack of 2", "Great Value bacon", "Great Value butter", "Boursin or Mon marché fraîcheur double-cream brie", "P'tit Québec shredded cheese", "Carnation evaporated milk", "Becel margarine", "Saporito extra-virgin olive oil", "Olymel fresh chicken thighs, back attached"];
 
 // Tuiles « Aliments à sélectionner » : [nom FR, nom EN, id du produit au meilleur prix]
-const TILES = [["Framboises","Raspberries",0],["Beurre","Butter",32],["Dindon","Turkey",13],["Brocoli","Broccoli",6],["Pommes de terre","Potatoes",31],["Saumon","Salmon",26],["Bœuf haché","Ground beef",15],["Pommes","Apples",4],["Avocats","Avocados",55],["Patates douces","Sweet potatoes",5],["Bleuets","Blueberries",12],["Porc haché","Ground pork",36]];
+const TILES = [["Mûres","Blackberries",12],["Pommes de terre","Potatoes",1],["Œufs","Eggs",20],["Carottes","Carrots",17],["Dindon","Turkey",31],["Patates douces","Sweet potatoes",38],["Brocoli","Broccoli",25],["Avocats","Avocados",48],["Bœuf haché","Ground beef",3],["Framboises","Raspberries",13],["Jambon","Ham",62],["Bleuets","Blueberries",60]];
 
 // Section « Le même produit, pas le même prix » : [nom FR, nom EN, ids à comparer]
-const COMPARE = [["Beurre","Butter",[32,68]],["Framboises","Raspberries",[0,29,50]],["Dindon","Turkey",[13,24,39]],["Poitrines de poulet","Chicken breasts",[1,48,62]],["Côtelettes de porc","Pork chops",[2,49]],["Patates douces","Sweet potatoes",[5,65]],["Brocoli","Broccoli",[6,33]]];
+const COMPARE = [["Mûres","Blackberries",[0,12,36]],["Œufs","Eggs",[2,20]],["Dindon","Turkey",[21,31,53]],["Patates douces","Sweet potatoes",[27,38,61]],["Avocats (sac de 5)","Avocados (bag of 5)",[7,42,48]],["Canneberges","Cranberries",[14,37]],["Fromage P'tit Québec","P'tit Québec cheese",[5,67]]];
 
 // Catégories : [clé, FR, EN]
 const CATS = [["all","Tout voir","View all"],["petit","Petit budget","Small budget"],["fl","Fruits et légumes","Fruits & vegetables"],["v","Viandes","Meats"],["pl","Produits laitiers","Dairy"],["gm","Garde-manger","Pantry"]];
 
-const PERIOD_END = new Date("2026-12-09T23:59:59");
+const PERIOD_END = new Date("2026-12-16T23:59:59");
 
 const S = {
   fr: {
     mylist: "Ma liste", chosen0: "0 article choisi", chosen1: "1 article choisi", chosenN: n => n + " articles choisis",
     tileChosen: n => n + " choisi", tileNone: "Aucun aliment choisi pour le moment.", seeList: "Voir ma liste",
-    days: d => `Plus que ${d} jours. Les prix se terminent mercredi 9 décembre`,
+    days: d => `Plus que ${d} jours. Les prix se terminent mercredi 16 décembre`,
     heroStats: g => `72 aubaines · 6 épiceries comparées · jusqu'à ${g} d'écart sur un même produit`,
     best: "Meilleur prix", flyerPrice: "Prix de circulaire", add: "+ Ajouter", added: "Ajouté ✓", photoNA: "Photo non disponible",
     saveVs: (amt, store, price) => `Économisez ${amt} vs ${store} (${price})`,
@@ -442,7 +442,7 @@ const S = {
     flyerWord: "Circulaire", drawerTitle: "Ma liste de courses", back: "← Continuer de magasiner", clearBtn: "Supprimer liste", clearSure: "Sûr ?",
     toastAdd: "Ajouté à la liste de courses", toastRemove: "Retiré de la liste", toastBought: "Mis dans vos achats",
     copyOk: "Liste copiée", copyFail: "Copie impossible sur cet appareil",
-    listHead: "Ma liste Zeluvia", dlHead: "Ma liste Zeluvia : prix du 3 au 9 décembre 2026",
+    listHead: "Ma liste Zeluvia", dlHead: "Ma liste Zeluvia : prix du 10 au 16 décembre 2026",
     heroTitle: "Vos besoins,<br>vos meilleurs prix.",
     heroSub: "Les prix de 6 épiceries, comparés pour vous. Touchez les aliments qu'il vous faut : on garde le meilleur prix de la semaine et on prépare votre liste, magasin par magasin.",
     heroCta: "Voir les aubaines de la semaine ↓",
@@ -456,17 +456,17 @@ const S = {
     selHint: "Touchez « Ajouter » pour mettre une aubaine dans votre liste.",
     needLabel: "J'ai besoin de",
     footTitle: "Une circulaire complète à consulter ?",
-    footNote: "Prix valides du 3 au 9 décembre 2026. Prix relevés dans les circulaires de la semaine des 6 épiceries. Les prix en magasin peuvent varier.",
+    footNote: "Prix valides du 10 au 16 décembre 2026. Prix relevés dans les circulaires de la semaine des 6 épiceries. Les prix en magasin peuvent varier.",
     legalNote: "Zeluvia est indépendant et n'est affilié à aucune des épiceries nommées. Les noms des enseignes appartiennent à leurs propriétaires respectifs.",
     srcSummary: "Sources des prix et des photos",
-    srcP: "Prix : circulaires hebdomadaires officielles de IGA, Maxi, Metro, Provigo, Super C et Walmart (semaine du 3 au 9 décembre 2026). Photos : photos des produits lorsqu'elles sont disponibles ; sinon, la mention « Photo non disponible » s'affiche.",
+    srcP: "Prix : circulaires hebdomadaires officielles de IGA, Maxi, Metro, Provigo, Super C et Walmart (semaine du 10 au 16 décembre 2026). Photos : photos des produits lorsqu'elles sont disponibles ; sinon, la mention « Photo non disponible » s'affiche.",
     kofi: "☕ Offrir un café : 3 $",
     seeFlyer: name => "Voir la circulaire " + name
   },
   en: {
     mylist: "My list", chosen0: "0 items selected", chosen1: "1 item selected", chosenN: n => n + " items selected",
     tileChosen: n => n + " selected", tileNone: "No food selected yet.", seeList: "See my list",
-    days: d => `Only ${d} days left. Prices end Wednesday, December 9`,
+    days: d => `Only ${d} days left. Prices end Wednesday, December 16`,
     heroStats: g => `72 deals · 6 stores compared · up to ${g} difference on the same product`,
     best: "Best price", flyerPrice: "Flyer price", add: "+ Add", added: "Added ✓", photoNA: "Photo not available",
     saveVs: (amt, store, price) => `Save ${amt} vs ${store} (${price})`,
@@ -482,7 +482,7 @@ const S = {
     flyerWord: "Flyer", drawerTitle: "My grocery list", back: "← Continue shopping", clearBtn: "Delete list", clearSure: "Sure?",
     toastAdd: "Added to your grocery list", toastRemove: "Removed from the list", toastBought: "Moved to your purchases",
     copyOk: "List copied", copyFail: "Copy isn't available on this device",
-    listHead: "My Zeluvia list", dlHead: "My Zeluvia list: prices for December 3 to 9, 2026",
+    listHead: "My Zeluvia list", dlHead: "My Zeluvia list: prices for December 10 to 16, 2026",
     heroTitle: "Your needs,<br>your best prices.",
     heroSub: "Prices from 6 grocery stores, compared for you. Tap the foods you need: we keep the week's best price and build your list, store by store.",
     heroCta: "See this week's deals ↓",
@@ -496,10 +496,10 @@ const S = {
     selHint: "Tap “Add” to put a deal in your list.",
     needLabel: "I need",
     footTitle: "Want to browse a full flyer?",
-    footNote: "Prices valid December 3 to 9, 2026. Prices taken from this week's flyers at the 6 stores. In-store prices may vary.",
+    footNote: "Prices valid December 10 to 16, 2026. Prices taken from this week's flyers at the 6 stores. In-store prices may vary.",
     legalNote: "Zeluvia is independent and is not affiliated with any of the stores named. Store names belong to their respective owners.",
     srcSummary: "Price and photo sources",
-    srcP: "Prices: official weekly flyers from IGA, Maxi, Metro, Provigo, Super C and Walmart (week of December 3 to 9, 2026). Photos: product photos when available; otherwise “Photo not available” is shown.",
+    srcP: "Prices: official weekly flyers from IGA, Maxi, Metro, Provigo, Super C and Walmart (week of December 10 to 16, 2026). Photos: product photos when available; otherwise “Photo not available” is shown.",
     kofi: "☕ Buy me a coffee: $3",
     seeFlyer: name => "See the " + name + " flyer"
   }
@@ -515,7 +515,7 @@ if (lang !== "en") lang = "fr";
 const T = () => S[lang];
 const fmt = n => lang === "en" ? "$" + n.toFixed(2) : n.toFixed(2).replace(".", ",") + " $";
 const nm = it => lang === "en" ? NAME_EN[it[5]] : it[1];
-const UNIT_EN = { "ch.": "each", "sac 2 lb": "2 lb bag", "sac 340 g": "340 g bag", "sac 5": "bag of 5", "sac 10 lb": "10 lb bag", "sac 4 lb": "4 lb bag", "sac 3 lb": "3 lb bag", "sac 8 lb": "8 lb bag", "sac 10 kg": "10 kg bag", "paquet 6": "pack of 6", "paquet 3": "pack of 3", "caisse 4 lb": "4 lb box", "boîte 5 lb": "5 lb box", "1 chopine": "1 pint", "3 lb": "3 lb", "1,75 L": "1.75 L", "1,2 kg": "1.2 kg", "format éco": "value size", "10 unités": "10 pack", "1,54 L": "1.54 L" };
+const UNIT_EN = { "ch.": "each", "sac 2 lb": "2 lb bag", "sac 340 g": "340 g bag", "sac 5": "bag of 5", "sac 10 lb": "10 lb bag", "sac 4 lb": "4 lb bag", "sac 3 lb": "3 lb bag", "sac 8 lb": "8 lb bag", "sac 10 kg": "10 kg bag", "paquet 6": "pack of 6", "paquet 3": "pack of 3", "caisse 4 lb": "4 lb box", "boîte 5 lb": "5 lb box", "1 chopine": "1 pint", "3 lb": "3 lb", "1,75 L": "1.75 L", "1,2 kg": "1.2 kg", "format éco": "value size", "10 unités": "10 pack", "1,54 L": "1.54 L", "duo": "duo", "2,5 kg": "2.5 kg", "552-871 g": "552-871 g", "177-235 g": "177-235 g", "150-200 g": "150-200 g", "637-850 g": "637-850 g", "400-600 g": "400-600 g" };
 const unitLabel = u => u.startsWith("/") ? "" : (lang === "en" ? (UNIT_EN[u] || u) : (u === "ch." ? "chacun" : u));
 const priceDisp = it => fmt(it[2]) + (it[3].startsWith("/") ? it[3] : "");
 

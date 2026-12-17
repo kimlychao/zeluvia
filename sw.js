@@ -1,4 +1,4 @@
-const CACHE = "zeluvia-v94-2026-12-10";
+const CACHE = "zeluvia-v95-2026-12-17";
 const ASSETS = [
   "./",
   "./index.html",
